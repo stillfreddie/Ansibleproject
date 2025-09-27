@@ -1,0 +1,29 @@
+# Local .terraform directories
+.terraform/
+
+# Terraform lock and state files
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files (local-only configs)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan files
+*.tfplan
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Ignore PEM/keys if you generate locally
+*.pem
+*.key
+*.pub
